@@ -1,35 +1,27 @@
-<div align="center">
-  <img src="https://raw.githubusercontent.com/nisagara/.github/main/assets/header.svg?v=2" alt="nisagara AI Forks Header" width="100%" />
-</div>
+<p align="center">
+  <img src="https://raw.githubusercontent.com/nisagara/.github/main/assets/header.svg?v=3" alt="nisagara" width="100%" />
+</p>
 
-<br/>
-
-> [!NOTE]
-> **nisagara** is a curated organization housing **61 AI-related forked repositories**, organized by GitHub Topics (`ai-agents`, `ai-video-motion`, `ai-design-ui`, `ai-llm-tools`, `ai-diffusion-music`) for fast discovery and clean separation from personal projects.
-
-<div align="center">
-  <img src="https://raw.githubusercontent.com/nisagara/.github/main/assets/categories-overview.svg?v=2" alt="Category Overview Cards" width="100%" />
-</div>
-
-> [!TIP]
-> Filter repositories directly on GitHub by clicking any topic tag:
-> [`ai-agents`](https://github.com/orgs/nisagara/repositories?q=topic%3Aai-agents) · [`ai-video-motion`](https://github.com/orgs/nisagara/repositories?q=topic%3Aai-video-motion) · [`ai-design-ui`](https://github.com/orgs/nisagara/repositories?q=topic%3Aai-design-ui) · [`ai-llm-tools`](https://github.com/orgs/nisagara/repositories?q=topic%3Aai-llm-tools) · [`ai-diffusion-music`](https://github.com/orgs/nisagara/repositories?q=topic%3Aai-diffusion-music)
+Filter by topic:
+[ai-agents (20)](https://github.com/orgs/nisagara/repositories?q=topic%3Aai-agents) ·
+[ai-video-motion (21)](https://github.com/orgs/nisagara/repositories?q=topic%3Aai-video-motion) ·
+[ai-design-ui (9)](https://github.com/orgs/nisagara/repositories?q=topic%3Aai-design-ui) ·
+[ai-llm-tools (6)](https://github.com/orgs/nisagara/repositories?q=topic%3Aai-llm-tools) ·
+[ai-diffusion-music (5)](https://github.com/orgs/nisagara/repositories?q=topic%3Aai-diffusion-music)
 
 ---
 
-## Repository Directory
-
-### AI Coding Agents, Skills & Orchestration (`ai-agents`)
+### `ai-agents` — Coding Agents, Skills & Orchestration
 
 | Repository | Description |
 | :--- | :--- |
 | [OpenSpec](https://github.com/nisagara/OpenSpec) | Spec-driven development (SDD) for AI coding assistants |
-| [orchestkit](https://github.com/nisagara/orchestkit) | Free and open-source skills, agents, and hooks for Claude Code |
+| [orchestkit](https://github.com/nisagara/orchestkit) | Skills, agents, and hooks for Claude Code |
 | [ecc](https://github.com/nisagara/ecc) | Agent harness performance optimization system |
 | [herdr](https://github.com/nisagara/herdr) | Runtime for coding agents |
 | [multica](https://github.com/nisagara/multica) | Team workspace for coding agents |
 | [orca](https://github.com/nisagara/orca) | Run a fleet of bots with your own subscription |
-| [agy-fast](https://github.com/nisagara/agy-fast) | Non-invasive MCP accelerator plugin for Google Antigravity |
+| [agy-fast](https://github.com/nisagara/agy-fast) | MCP accelerator plugin for Google Antigravity |
 | [looper](https://github.com/nisagara/looper) | Autonomous dev team of AI coding agents across GitHub repos |
 | [zeus-agent-orchestrator](https://github.com/nisagara/zeus-agent-orchestrator) | Supervise teams of coding agents from planning to merge |
 | [agency-agents](https://github.com/nisagara/agency-agents) | Complete AI agency of specialized agents |
@@ -44,7 +36,7 @@
 | [warp](https://github.com/nisagara/warp) | Agentic development environment |
 | [opencode-antigravity-multi-auth](https://github.com/nisagara/opencode-antigravity-multi-auth) | Multi-auth support for OpenCode Antigravity |
 
-### AI Video, Motion, 3D & Game Assets (`ai-video-motion`)
+### `ai-video-motion` — Video, Motion, 3D & Game Assets
 
 | Repository | Description |
 | :--- | :--- |
@@ -70,7 +62,7 @@
 | [mcp-for-blender](https://github.com/nisagara/mcp-for-blender) | Control Blender 3D with any LLM |
 | [blender-plugin](https://github.com/nisagara/blender-plugin) | Scenario for Blender: AI images, video, 3D & PBR materials |
 
-### AI UI, Design & Code Quality (`ai-design-ui`)
+### `ai-design-ui` — UI, Design & Code Quality
 
 | Repository | Description |
 | :--- | :--- |
@@ -84,7 +76,7 @@
 | [ai-review](https://github.com/nisagara/ai-review) | AI-powered code review tool for GitHub, GitLab & Bitbucket |
 | [figma-mcp-go](https://github.com/nisagara/figma-mcp-go) | Figma MCP for free users |
 
-### LLM, Automation & AI Tools (`ai-llm-tools`)
+### `ai-llm-tools` — LLM, Automation & Tools
 
 | Repository | Description |
 | :--- | :--- |
@@ -95,7 +87,7 @@
 | [AgentPilot](https://github.com/nisagara/AgentPilot) | Workflow automation platform for AI workflows |
 | [AppFlowy](https://github.com/nisagara/AppFlowy) | AI collaborative workspace |
 
-### Diffusion, Image/Video Restoration & Music AI (`ai-diffusion-music`)
+### `ai-diffusion-music` — Diffusion, Restoration & Music AI
 
 | Repository | Description |
 | :--- | :--- |
