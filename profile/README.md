@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://raw.githubusercontent.com/nisagara/.github/main/assets/header.svg" alt="nisagara AI Forks Header" width="100%" />
+  <img src="https://raw.githubusercontent.com/nisagara/.github/main/assets/header.svg?v=2" alt="nisagara AI Forks Header" width="100%" />
 </div>
 
 <br/>
@@ -8,7 +8,7 @@
 > **nisagara** is a curated organization housing **61 AI-related forked repositories**, organized by GitHub Topics (`ai-agents`, `ai-video-motion`, `ai-design-ui`, `ai-llm-tools`, `ai-diffusion-music`) for fast discovery and clean separation from personal projects.
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/nisagara/.github/main/assets/categories-overview.svg" alt="Category Overview Cards" width="100%" />
+  <img src="https://raw.githubusercontent.com/nisagara/.github/main/assets/categories-overview.svg?v=2" alt="Category Overview Cards" width="100%" />
 </div>
 
 > [!TIP]
