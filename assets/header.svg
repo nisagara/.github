@@ -1,27 +1,20 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 220" width="100%" height="220" fill="none">
-  <rect width="1200" height="220" rx="12" fill="#0969DA"/>
-  <rect x="1" y="1" width="1198" height="218" rx="11" stroke="#1F6FEB" stroke-width="2"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 180" width="100%" height="180" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1200" y2="180" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0EA5E9"/>
+      <stop offset="100%" stop-color="#1D4ED8"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="180" rx="12" fill="url(#bg)"/>
 
-  <!-- Subtle architectural grid lines -->
-  <line x1="0" y1="55" x2="1200" y2="55" stroke="#FFFFFF" stroke-opacity="0.08"/>
-  <line x1="0" y1="165" x2="1200" y2="165" stroke="#FFFFFF" stroke-opacity="0.08"/>
-  <line x1="880" y1="0" x2="880" y2="220" stroke="#FFFFFF" stroke-opacity="0.10"/>
-
-  <!-- Right-side badge with nisagara N logo -->
-  <rect x="940" y="56" width="108" height="108" rx="16" fill="#FFFFFF" fill-opacity="0.12" stroke="#FFFFFF" stroke-opacity="0.28"/>
-  <g transform="translate(962, 78) scale(0.64)">
-    <!-- Left vertical bar with rounded top-left & bottom-right -->
+  <!-- Direct N Logo (no card/box) -->
+  <g transform="translate(56, 46) scale(0.88)">
     <path d="M0 24 C0 10.7 10.7 0 24 0 L24 76 C24 89.3 13.3 100 0 100 Z" fill="#FFFFFF"/>
-    <!-- Center diagonal swoosh -->
     <path d="M33 0 C50 0 64 28 67 58 L67 100 C50 100 36 72 33 42 Z" fill="#FFFFFF"/>
-    <!-- Right vertical bar with rounded top-left & bottom-right -->
     <path d="M76 24 C76 10.7 86.7 0 100 0 L100 76 C100 89.3 89.3 100 76 100 Z" fill="#FFFFFF"/>
   </g>
 
-  <!-- Typography -->
-  <text x="56" y="96" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="42" font-weight="800" fill="#FFFFFF" letter-spacing="-1">nisagara</text>
-  <text x="56" y="132" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="18" font-weight="400" fill="#E0F2FE">AI forks, agent workflows, and creative tools — kept in one place.</text>
-
-  <!-- Crisp metadata strip -->
-  <text x="56" y="192" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" font-weight="600" fill="#BFDBFE">61 REPOSITORIES  •  5 TOPICS  •  GITHUB.COM/NISAGARA</text>
+  <!-- Clean Typography -->
+  <text x="176" y="88" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="40" font-weight="800" fill="#FFFFFF" letter-spacing="-1">nisagara</text>
+  <text x="176" y="122" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="17" font-weight="400" fill="#E0F2FE">61 AI forks organized by topic</text>
 </svg>
