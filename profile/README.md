@@ -1,76 +1,106 @@
-# nisagara — AI Forks Collection
+<div align="center">
+  <img src="https://raw.githubusercontent.com/nisagara/.github/main/assets/header.svg" alt="nisagara AI Forks Header" width="100%" />
+</div>
 
-Curated collection of **61 AI-related forked repositories**, organized by category.
+<br/>
+
+> [!NOTE]
+> **nisagara** is a curated organization housing **61 AI-related forked repositories**, organized by GitHub Topics (`ai-agents`, `ai-video-motion`, `ai-design-ui`, `ai-llm-tools`, `ai-diffusion-music`) for fast discovery and clean separation from personal projects.
+
+<div align="center">
+  <img src="https://raw.githubusercontent.com/nisagara/.github/main/assets/categories-overview.svg" alt="Category Overview Cards" width="100%" />
+</div>
+
+> [!TIP]
+> Filter repositories directly on GitHub by clicking any topic tag:
+> [`ai-agents`](https://github.com/orgs/nisagara/repositories?q=topic%3Aai-agents) · [`ai-video-motion`](https://github.com/orgs/nisagara/repositories?q=topic%3Aai-video-motion) · [`ai-design-ui`](https://github.com/orgs/nisagara/repositories?q=topic%3Aai-design-ui) · [`ai-llm-tools`](https://github.com/orgs/nisagara/repositories?q=topic%3Aai-llm-tools) · [`ai-diffusion-music`](https://github.com/orgs/nisagara/repositories?q=topic%3Aai-diffusion-music)
 
 ---
 
-## 🤖 AI Coding Agents, Skills & Orchestration (`ai-agents`)
-- [OpenSpec](https://github.com/nisagara/OpenSpec) — Spec-driven development (SDD) for AI coding assistants
-- [orchestkit](https://github.com/nisagara/orchestkit) — Skills, agents, and hooks for Claude Code
-- [ecc](https://github.com/nisagara/ecc) — Agent harness performance optimization system
-- [herdr](https://github.com/nisagara/herdr) — Runtime for coding agents
-- [multica](https://github.com/nisagara/multica) — Team workspace for coding agents
-- [orca](https://github.com/nisagara/orca) — Run a fleet of bots with your own subscription
-- [agy-fast](https://github.com/nisagara/agy-fast) — MCP accelerator plugin for Google Antigravity
-- [looper](https://github.com/nisagara/looper) — Autonomous dev team of AI coding agents across GitHub repos
-- [zeus-agent-orchestrator](https://github.com/nisagara/zeus-agent-orchestrator) — Supervise teams of coding agents from planning to merge
-- [agency-agents](https://github.com/nisagara/agency-agents) — Complete AI agency of specialized agents
-- [agentlas-os](https://github.com/nisagara/agentlas-os) — Keep specialist agents in a hub with per-task orchestrators
-- [agent-skills](https://github.com/nisagara/agent-skills) — Production-grade engineering skills for AI coding agents
-- [skills](https://github.com/nisagara/skills) — Skills for Design Engineers
-- [superior-skills](https://github.com/nisagara/superior-skills) — Opinionated rule set for AI coding agents
-- [awesome-claude-code-subagents](https://github.com/nisagara/awesome-claude-code-subagents) — 100+ specialized Claude Code subagents
-- [awesome-gamedev-agent-skills](https://github.com/nisagara/awesome-gamedev-agent-skills) — 79 game-dev skills for AI coding agents
-- [Claude-Code-Game-Studios](https://github.com/nisagara/Claude-Code-Game-Studios) — Turn Claude Code into a full game dev studio
-- [instagram-agent-skill](https://github.com/nisagara/instagram-agent-skill) — Claude skills for running an Instagram account
-- [warp](https://github.com/nisagara/warp) — Agentic development environment
-- [opencode-antigravity-multi-auth](https://github.com/nisagara/opencode-antigravity-multi-auth) — Multi-auth support for OpenCode Antigravity
+## Repository Directory
 
-## 🎨 AI UI, Design & Code Quality (`ai-design-ui`)
-- [unslop](https://github.com/nisagara/unslop) — Claude skill to turn vibecoded AI UI into designed interfaces
-- [unslop-anything](https://github.com/nisagara/unslop-anything) — Agent skill that finds and fixes AI-looking UI/UX
-- [avoid-ai-writing](https://github.com/nisagara/avoid-ai-writing) — Skill that audits and rewrites content to remove AI patterns
-- [openui](https://github.com/nisagara/openui) — The Open Standard for Generative UI
-- [open-design](https://github.com/nisagara/open-design) — Collaborative AI Design Agent Workspace
-- [openpencil](https://github.com/nisagara/openpencil) — Open-source AI-native vector design tool
-- [open-code-review](https://github.com/nisagara/open-code-review) — Hybrid architecture AI code review
-- [ai-review](https://github.com/nisagara/ai-review) — AI-powered code review tool for GitHub/GitLab/Bitbucket
-- [figma-mcp-go](https://github.com/nisagara/figma-mcp-go) — Figma MCP for free users
+### AI Coding Agents, Skills & Orchestration (`ai-agents`)
 
-## 🎬 AI Video, Motion, 3D & Game Assets (`ai-video-motion`)
-- [hyperframes](https://github.com/nisagara/hyperframes) — Open-source AI video editor by HeyGen
-- [hyperframes-launches](https://github.com/nisagara/hyperframes-launches) — HyperFrames compositions for product launch videos
-- [lumreels](https://github.com/nisagara/lumreels) — Text to vertical video in 100+ styles
-- [seecut](https://github.com/nisagara/seecut) — AI editor that watches its own cut
-- [luna](https://github.com/nisagara/luna) — Local-first video downloader and AI clipper
-- [video-shotcraft](https://github.com/nisagara/video-shotcraft) — AI video skill for cinematic product promos
-- [openmotion](https://github.com/nisagara/openmotion) — Open-source Claude Motion & CapCut alternative
-- [motion-anything](https://github.com/nisagara/motion-anything) — Agentic, chat-native motion engine
-- [Vibe-motion-skills](https://github.com/nisagara/Vibe-motion-skills) — Agent skills for vibe motion
-- [mg-styles-15](https://github.com/nisagara/mg-styles-15) — 15 motion design styles generated by Claude
-- [huashu-art-motion](https://github.com/nisagara/huashu-art-motion) — Art animation skill with 35 styles
-- [line-art-animation](https://github.com/nisagara/line-art-animation) — Animated line-art SVG components skill
-- [banana3-25d-parallax](https://github.com/nisagara/banana3-25d-parallax) — 2.5D parallax reel using Nano Banana 3
-- [banana3-3d-poster](https://github.com/nisagara/banana3-3d-poster) — 3D spatial typography motion poster using Nano Banana 3
-- [Unlimited-SVG](https://github.com/nisagara/Unlimited-SVG) — Projection of visual worlds into SVG
-- [papercraft](https://github.com/nisagara/papercraft) — Agent skill for handcrafted papercraft scenes & games
-- [gameassetstudio](https://github.com/nisagara/gameassetstudio) — Local 2D game asset studio with AI animations & MCP tools
-- [opengame](https://github.com/nisagara/opengame) — The Super Game Agent for AI agents
-- [ohmygame](https://github.com/nisagara/ohmygame) — Open-source studio for making games with AI
-- [mcp-for-blender](https://github.com/nisagara/mcp-for-blender) — Control Blender 3D with any LLM
-- [blender-plugin](https://github.com/nisagara/blender-plugin) — Scenario for Blender: AI images, video, 3D & PBR materials
+| Repository | Description |
+| :--- | :--- |
+| [OpenSpec](https://github.com/nisagara/OpenSpec) | Spec-driven development (SDD) for AI coding assistants |
+| [orchestkit](https://github.com/nisagara/orchestkit) | Free and open-source skills, agents, and hooks for Claude Code |
+| [ecc](https://github.com/nisagara/ecc) | Agent harness performance optimization system |
+| [herdr](https://github.com/nisagara/herdr) | Runtime for coding agents |
+| [multica](https://github.com/nisagara/multica) | Team workspace for coding agents |
+| [orca](https://github.com/nisagara/orca) | Run a fleet of bots with your own subscription |
+| [agy-fast](https://github.com/nisagara/agy-fast) | Non-invasive MCP accelerator plugin for Google Antigravity |
+| [looper](https://github.com/nisagara/looper) | Autonomous dev team of AI coding agents across GitHub repos |
+| [zeus-agent-orchestrator](https://github.com/nisagara/zeus-agent-orchestrator) | Supervise teams of coding agents from planning to merge |
+| [agency-agents](https://github.com/nisagara/agency-agents) | Complete AI agency of specialized agents |
+| [agentlas-os](https://github.com/nisagara/agentlas-os) | Keep specialist agents in a hub with per-task orchestrators |
+| [agent-skills](https://github.com/nisagara/agent-skills) | Production-grade engineering skills for AI coding agents |
+| [skills](https://github.com/nisagara/skills) | Skills for Design Engineers |
+| [superior-skills](https://github.com/nisagara/superior-skills) | Opinionated rule set for AI coding agents |
+| [awesome-claude-code-subagents](https://github.com/nisagara/awesome-claude-code-subagents) | 100+ specialized Claude Code subagents |
+| [awesome-gamedev-agent-skills](https://github.com/nisagara/awesome-gamedev-agent-skills) | 79 game-dev skills for AI coding agents |
+| [Claude-Code-Game-Studios](https://github.com/nisagara/Claude-Code-Game-Studios) | Turn Claude Code into a full game dev studio |
+| [instagram-agent-skill](https://github.com/nisagara/instagram-agent-skill) | Claude skills for running an Instagram account |
+| [warp](https://github.com/nisagara/warp) | Agentic development environment |
+| [opencode-antigravity-multi-auth](https://github.com/nisagara/opencode-antigravity-multi-auth) | Multi-auth support for OpenCode Antigravity |
 
-## 🖼️ Diffusion, Image/Video Restoration & Music AI (`ai-diffusion-music`)
-- [ComfyUI](https://github.com/nisagara/ComfyUI) — Modular diffusion model GUI, API, and backend
-- [ComfyUI-Manager](https://github.com/nisagara/ComfyUI-Manager) — Extension manager for ComfyUI
-- [real-esrgan](https://github.com/nisagara/real-esrgan) — General Image/Video Restoration
-- [ace-music-v1-flash](https://github.com/nisagara/ace-music-v1-flash) — Local text-to-song generation
-- [ace-step-ui](https://github.com/nisagara/ace-step-ui) — Open-source UI for ACE-Step 1.5 AI Music Generation
+### AI Video, Motion, 3D & Game Assets (`ai-video-motion`)
 
-## 🧠 LLM, Automation & AI Tools (`ai-llm-tools`)
-- [BitNet](https://github.com/nisagara/BitNet) — Official inference framework for 1-bit LLMs
-- [freellmapi](https://github.com/nisagara/freellmapi) — Free LLM providers and endpoints aggregator
-- [google-ai](https://github.com/nisagara/google-ai) — Terminal toolkit to inspect Google AI Pro offers
-- [obscura](https://github.com/nisagara/obscura) — Headless browser for AI agents and web scraping
-- [AgentPilot](https://github.com/nisagara/AgentPilot) — Workflow automation platform for AI workflows
-- [AppFlowy](https://github.com/nisagara/AppFlowy) — AI collaborative workspace
+| Repository | Description |
+| :--- | :--- |
+| [hyperframes](https://github.com/nisagara/hyperframes) | Open-source AI video editor by HeyGen |
+| [hyperframes-launches](https://github.com/nisagara/hyperframes-launches) | HyperFrames compositions for product launch videos |
+| [lumreels](https://github.com/nisagara/lumreels) | Text to vertical video in 100+ styles |
+| [seecut](https://github.com/nisagara/seecut) | AI editor that watches its own cut |
+| [luna](https://github.com/nisagara/luna) | Local-first video downloader and AI clipper |
+| [video-shotcraft](https://github.com/nisagara/video-shotcraft) | AI video skill for cinematic product promos |
+| [openmotion](https://github.com/nisagara/openmotion) | Open-source Claude Motion & CapCut alternative |
+| [motion-anything](https://github.com/nisagara/motion-anything) | Agentic, chat-native motion engine |
+| [Vibe-motion-skills](https://github.com/nisagara/Vibe-motion-skills) | Agent skills for vibe motion |
+| [mg-styles-15](https://github.com/nisagara/mg-styles-15) | 15 motion design styles generated by Claude |
+| [huashu-art-motion](https://github.com/nisagara/huashu-art-motion) | Art animation skill with 35 styles |
+| [line-art-animation](https://github.com/nisagara/line-art-animation) | Animated line-art SVG components skill |
+| [banana3-25d-parallax](https://github.com/nisagara/banana3-25d-parallax) | 2.5D parallax reel using Nano Banana 3 |
+| [banana3-3d-poster](https://github.com/nisagara/banana3-3d-poster) | 3D spatial typography motion poster using Nano Banana 3 |
+| [Unlimited-SVG](https://github.com/nisagara/Unlimited-SVG) | Projection of visual worlds into SVG |
+| [papercraft](https://github.com/nisagara/papercraft) | Agent skill for handcrafted papercraft scenes & games |
+| [gameassetstudio](https://github.com/nisagara/gameassetstudio) | Local 2D game asset studio with AI animations & MCP tools |
+| [opengame](https://github.com/nisagara/opengame) | The Super Game Agent for AI agents |
+| [ohmygame](https://github.com/nisagara/ohmygame) | Open-source studio for making games with AI |
+| [mcp-for-blender](https://github.com/nisagara/mcp-for-blender) | Control Blender 3D with any LLM |
+| [blender-plugin](https://github.com/nisagara/blender-plugin) | Scenario for Blender: AI images, video, 3D & PBR materials |
+
+### AI UI, Design & Code Quality (`ai-design-ui`)
+
+| Repository | Description |
+| :--- | :--- |
+| [unslop](https://github.com/nisagara/unslop) | Claude skill to turn vibecoded AI UI into designed interfaces |
+| [unslop-anything](https://github.com/nisagara/unslop-anything) | Agent skill that finds and fixes AI-looking UI/UX |
+| [avoid-ai-writing](https://github.com/nisagara/avoid-ai-writing) | Skill that audits and rewrites content to remove AI patterns |
+| [openui](https://github.com/nisagara/openui) | The Open Standard for Generative UI |
+| [open-design](https://github.com/nisagara/open-design) | Collaborative AI Design Agent Workspace |
+| [openpencil](https://github.com/nisagara/openpencil) | Open-source AI-native vector design tool |
+| [open-code-review](https://github.com/nisagara/open-code-review) | Hybrid architecture AI code review |
+| [ai-review](https://github.com/nisagara/ai-review) | AI-powered code review tool for GitHub, GitLab & Bitbucket |
+| [figma-mcp-go](https://github.com/nisagara/figma-mcp-go) | Figma MCP for free users |
+
+### LLM, Automation & AI Tools (`ai-llm-tools`)
+
+| Repository | Description |
+| :--- | :--- |
+| [BitNet](https://github.com/nisagara/BitNet) | Official inference framework for 1-bit LLMs |
+| [freellmapi](https://github.com/nisagara/freellmapi) | Free LLM providers and endpoints aggregator |
+| [google-ai](https://github.com/nisagara/google-ai) | Terminal toolkit to inspect Google AI Pro offers |
+| [obscura](https://github.com/nisagara/obscura) | Headless browser for AI agents and web scraping |
+| [AgentPilot](https://github.com/nisagara/AgentPilot) | Workflow automation platform for AI workflows |
+| [AppFlowy](https://github.com/nisagara/AppFlowy) | AI collaborative workspace |
+
+### Diffusion, Image/Video Restoration & Music AI (`ai-diffusion-music`)
+
+| Repository | Description |
+| :--- | :--- |
+| [ComfyUI](https://github.com/nisagara/ComfyUI) | Modular diffusion model GUI, API, and backend |
+| [ComfyUI-Manager](https://github.com/nisagara/ComfyUI-Manager) | Extension manager for ComfyUI |
+| [real-esrgan](https://github.com/nisagara/real-esrgan) | General Image/Video Restoration |
+| [ace-music-v1-flash](https://github.com/nisagara/ace-music-v1-flash) | Local text-to-song generation |
+| [ace-step-ui](https://github.com/nisagara/ace-step-ui) | Open-source UI for ACE-Step 1.5 AI Music Generation |
