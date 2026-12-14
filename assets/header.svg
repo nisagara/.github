@@ -1,31 +1,30 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 210" width="100%" height="210" fill="none">
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1200" y2="210" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#0EA5E9"/>
-      <stop offset="55%" stop-color="#0969DA"/>
-      <stop offset="100%" stop-color="#1D4ED8"/>
+      <stop offset="0%" stop-color="#0B1114"/>
+      <stop offset="65%" stop-color="#102A24"/>
+      <stop offset="100%" stop-color="#0B1114"/>
     </linearGradient>
     <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
-      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#FFFFFF" stroke-opacity="0.07" stroke-width="1"/>
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#00D084" stroke-opacity="0.08" stroke-width="1"/>
     </pattern>
   </defs>
 
   <rect width="1200" height="210" rx="12" fill="url(#bg)"/>
   <rect width="1200" height="210" rx="12" fill="url(#grid)"/>
 
-  <!-- Background Geometry -->
-  <circle cx="1090" cy="30" r="145" fill="#FFFFFF" fill-opacity="0.06"/>
-  <circle cx="1150" cy="190" r="100" fill="#BAE6FD" fill-opacity="0.12"/>
-  <circle cx="140" cy="210" r="115" fill="#FFFFFF" fill-opacity="0.05"/>
+  <!-- Subtle Emerald Ambient Glow -->
+  <circle cx="1100" cy="30" r="140" fill="#00D084" fill-opacity="0.08"/>
+  <circle cx="140" cy="210" r="110" fill="#047857" fill-opacity="0.12"/>
 
-  <!-- Direct N Logo (no card/box) -->
-  <g transform="translate(56, 55) scale(0.95)">
-    <path d="M0 24 C0 10.7 10.7 0 24 0 L24 76 C24 89.3 13.3 100 0 100 Z" fill="#FFFFFF"/>
-    <path d="M33 0 C50 0 64 28 67 58 L67 100 C50 100 36 72 33 42 Z" fill="#FFFFFF"/>
-    <path d="M76 24 C76 10.7 86.7 0 100 0 L100 76 C100 89.3 89.3 100 76 100 Z" fill="#FFFFFF"/>
+  <!-- Orbital Nexus N Mark (no card) -->
+  <g transform="translate(56, 52) scale(1.06)">
+    <path d="M 12 86 L 12 50 A 38 38 0 0 1 50 12 L 58 12 L 47 25 A 25 25 0 0 0 25 50 L 25 73 Z" fill="#FFFFFF"/>
+    <path d="M 88 14 L 88 50 A 38 38 0 0 1 50 88 L 42 88 L 53 75 A 25 25 0 0 0 75 50 L 75 27 Z" fill="#FFFFFF"/>
+    <path d="M 37 35 L 51 35 L 63 65 L 49 65 Z" fill="#00D084"/>
   </g>
 
-  <!-- Title & Subtitle -->
-  <text x="184" y="96" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="36" font-weight="800" fill="#FFFFFF" letter-spacing="-0.6">Nisagara — AI &amp; Business Digitalization</text>
-  <text x="184" y="132" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="17" font-weight="400" fill="#E0F2FE">61 AI forks organized by topic</text>
+  <!-- Title & Descriptor -->
+  <text x="192" y="98" font-family="Outfit, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="44" font-weight="600" fill="#FFFFFF" letter-spacing="-0.5">Nisagara</text>
+  <text x="195" y="132" font-family="Inter, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#00D084" letter-spacing="4">DIGITAL &amp; AI ADVISORY</text>
 </svg>
